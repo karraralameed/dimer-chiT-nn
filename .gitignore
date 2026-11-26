@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+logs/
+.ipynb_checkpoints/
+*-env/
+data/experimental/_figures/
