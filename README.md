@@ -36,7 +36,7 @@ Create a working folder:
 
 Clone the repository:
 
-    git clone https://github.com/<user>/dimer-chiT-nn.git
+    git clone https://github.com/karraralameed/dimer-chiT-nn.git
     cd dimer-chiT-nn
 
 Create a virtual environment with Python's venv:
