@@ -1,0 +1,39 @@
+id,metal,compound,doi,figure,quantity,per,units,field_T,convention,J_pub,J_unit,D_pub,g_pub,g_fixed,D_indep,D_method,use,note
+Fe_hoshikawa2021_1,Fe,complex 1 (oxido-bridged Fe(III)2),10.3390/molecules26040897,Fig. 4,chiT,dimer,cgs,0.5,-J,-205,cm-1,,2.00,1,,,1,published J outside the S5/2 training range (-102.5 cm-1 in the -2J convention); points above 28 K only
+Cu_kawano2025_1,Cu,doubly pyrazolato-bridged Cu(II)2,10.1039/d5nj02006a,Fig. 2,chiT,dimer,cgs,0.1,-2J,-191.52,cm-1,,2.12,0,,,1,
+Ni_vassilyeva2021_1,Ni,complex 1 (Ni2Zn2),10.1039/d0dt03957h,Fig. 11,chiT,dimer,cgs,0.5,+J,7.7,cm-1,,,0,2.27,HFEPR,1,
+Ni_vassilyeva2021_2,Ni,complex 2 (Ni2Zn2),10.1039/d0dt03957h,Fig. 11,chiT,dimer,cgs,0.5,+J,-6.5,cm-1,,,0,-4.491,HFEPR,1,
+Ni_vassilyeva2021_3,Ni,complex 3,10.1039/d0dt03957h,Fig. 11,chiT,dimer,cgs,0.5,+J,-0.6,cm-1,,,0,-11.398,HFEPR,1,
+Cu_wannarit2013_4,Cu,complex 4,10.1039/c2cp43839a,Fig. 3,chiT,dimer,cgs,1.0,-J,104,cm-1,,2.167,0,,,1,measured at 1 T (0.05 T at the lowest temperatures)
+Ni_mondal2018_3,Ni,complex 3,10.3390/magnetochemistry4040051,Fig. 5,chiT,dimer,cgs,0.075,-2J,5.50,cm-1,,2.30,0,,,0,markers hidden under the fit line; not digitisable
+Mn_mautner2023_1,Mn,[Mn2(HL)(mu-OAc)2]PF6 (1),10.1039/d3nj02380j,Fig. 6,mueff,dimer,cgs,0.5,-2J,-1.64,cm-1,,2.04,0,,,1,sign of J taken from the text (antiferromagnetic); mu_eff per Mn2 unit
+Ni_horn2018_1,Ni,[Ni2(L1)(mu-OAc)(H2O)2](ClO4)2·H2O,10.3389/fchem.2018.00441,Fig. 4,chiT,dimer,cgs,0.05,-2J,-27.4,cm-1,28.4,2.29,0,,,0,chiT(300 K) = 3.6 cm3 K mol-1 is 40 % above the spin-only value for two Ni(II) at g = 2.29 and cannot be reproduced by the published parameters (normalisation problem); excluded
+Cr_gamage2022_a,Cr,Cr2Se2(en)4Cl2,10.1021/acs.inorgchem.2c00298,Fig. 4a,chiT,dimer,cgs,0.1,+J,15.1,cm-1,,2.00,0,-0.4,HFEPR,1,published fit needs biquadratic exchange j = 2.1 cm-1 (outside the networks' Hamiltonian)
+Cr_gamage2022_b,Cr,Cr2Se2(en)4Br2,10.1021/acs.inorgchem.2c00298,Fig. 4b,chiT,dimer,cgs,0.1,+J,17.7,cm-1,,2.00,0,-0.4,HFEPR,1,biquadratic exchange j = 1.0 cm-1
+Cr_gamage2022_c,Cr,Cr2S2(en)4Cl2,10.1021/acs.inorgchem.2c00298,Fig. 4c,chiT,dimer,cgs,0.1,+J,49.0,cm-1,,1.99,0,-0.09,HFEPR,1,biquadratic exchange j = 4.6 cm-1; chiT slightly negative below 20 K (diamagnetic correction)
+Cr_gamage2022_d,Cr,Cr2Se8(en)4,10.1021/acs.inorgchem.2c00298,Fig. 4d,chiT,dimer,cgs,0.1,+J,-6.1,cm-1,,2.00,0,,,1,ferromagnetic; drop below 18 K from intermolecular coupling; biquadratic exchange j = 0.85 cm-1
+Cr_fraser2017_1,Cr,compound 1,10.1039/c7dt01197k,Fig. 5,chiT,dimer,cgs,1.0,-2J,-14.13,cm-1,,2.00,1,,,1,colour-coded panel of eight curves; used up to 175 K
+Cr_fraser2017_2,Cr,compound 2,10.1039/c7dt01197k,Fig. 5,chiT,dimer,cgs,0.1,-2J,-5.37,cm-1,,2.00,1,,,0,markers hidden by the curves of 4 and 5
+Cr_fraser2017_3,Cr,compound 3,10.1039/c7dt01197k,Fig. 5,chiT,dimer,cgs,0.1,-2J,-6.23,cm-1,,2.00,1,,,0,markers hidden by the curves of 5 and 8
+Cr_fraser2017_4,Cr,compound 4,10.1039/c7dt01197k,Fig. 5,chiT,dimer,cgs,0.1,-2J,-5.77,cm-1,,2.00,1,,,1,
+Cr_fraser2017_5,Cr,compound 5,10.1039/c7dt01197k,Fig. 5,chiT,dimer,cgs,0.1,-2J,-6.16,cm-1,,2.00,1,,,0,markers hidden by the curves of 3 and 4
+Cr_fraser2017_6,Cr,compound 6,10.1039/c7dt01197k,Fig. 5,chiT,dimer,cgs,0.5,-2J,-3.97,cm-1,,2.00,1,,,1,
+Cr_fraser2017_7,Cr,compound 7,10.1039/c7dt01197k,Fig. 5,chiT,dimer,cgs,0.1,-2J,-9.35,cm-1,,2.00,1,,,1,
+Cr_fraser2017_8,Cr,compound 8,10.1039/c7dt01197k,Fig. 5,chiT,dimer,cgs,0.5,-2J,-2.71,cm-1,,2.00,1,,,1,
+Ni_jana2023_1,Ni,complex 1 (doubly end-on azide-bridged),10.1039/d3ra00737e,Fig. 3,chiT,dimer,cgs,1.0,-2J,36.8,cm-1,7.79,2.14,0,,,1,published fit with D and zJ'
+Ni_jana2023_2,Ni,complex 2 (doubly end-on cyanate-bridged),10.1039/d3ra00737e,Fig. 4,chiT,dimer,cgs,1.0,-2J,4.17,cm-1,9.11,2.22,0,,,1,published fit with D and zJ'
+Ni_jana2023_3,Ni,complex 3 (doubly end-on azide-bridged),10.1039/d3ra00737e,Fig. 3,chiT,dimer,cgs,1.0,-2J,34.48,cm-1,13.61,2.07,0,,,1,published fit with D and zJ'
+Ni_jana2023_4,Ni,complex 4 (doubly end-on cyanate-bridged),10.1039/d3ra00737e,Fig. 4,chiT,dimer,cgs,1.0,-2J,5.75,cm-1,10.8,2.18,0,,,1,published fit with D and zJ'
+Ni_jana2023_5,Ni,complex 5 (doubly end-on cyanate-bridged),10.1039/d3ra00737e,Fig. 4,chiT,dimer,cgs,1.0,-2J,7.8,cm-1,2.0,2.238,0,,,1,published fit with D and zJ'
+Ni_jana2023_6,Ni,complex 6 (doubly end-on cyanate-bridged),10.1039/d3ra00737e,Fig. 4,chiT,dimer,cgs,1.0,-2J,9.1,cm-1,2.84,2.141,0,,,1,published fit with D and zJ'
+Ni_jana2023_7,Ni,complex 7 (doubly end-on cyanate-bridged),10.1039/d3ra00737e,Fig. 4,chiT,dimer,cgs,1.0,-2J,4.6,cm-1,7.63,1.973,0,,,1,published fit with D and zJ'
+Ni_jana2023_8,Ni,complex 8 (doubly end-on cyanate-bridged),10.1039/d3ra00737e,Fig. 4,chiT,dimer,cgs,1.0,-2J,4.7,cm-1,2.34,2.315,0,,,1,published fit with D and zJ'
+Ni_herchel2007_1,Ni,[Ni2(en)4Cl2]Cl2,10.1021/ja0725807,Fig. 2,mueff,dimer,cgs,0.1,-J,9.66,cm-1,-4.78,,0,-4.78,HFEPR,1,earlier susceptibility fits of this compound gave D = -6.5 / +11.1 / -10.0 / -9.7 cm-1; published fit also has D_AB = -0.64 and zj
+Ni_ansbro2018_1,Ni,[(Ni(hfacac)2)2(bpym)],10.1039/c8dt02570c,Fig. 2a,chiT,dimer,cgs,0.1,-J,-16,cm-1,,2.10,0,2.53,INS,1,authors state chiT is insensitive to D (fit without ZFS); INS gives J = -16.34 cm-1 (-J convention) and E = 0.84 cm-1
+Ni_jeremies2016_3,Ni,[Ni2(L2)][ClO4]2 (3),10.1021/acs.inorgchem.5b02743,Fig. 5,mueff,dimer,cgs,0.5,-2J,-15,cm-1,0.0035,2.18,0,,,1,authors state their D values are not accurate; data to 330 K (used to 300 K)
+Ni_jeremies2016_8,Ni,[Ni2(L2)(mu-N3)][BPh4] (8),10.1021/acs.inorgchem.5b02743,Fig. 5,mueff,dimer,cgs,0.5,-2J,13,cm-1,8.46,2.18,1,,,1,authors state their D values are not accurate; data to 330 K (used to 300 K)
+Ni_walsh2014_1,Ni,compound 1,10.1021/ic501036h,Fig. 4A,chiT,dimer,cgs,,-2J,,cm-1,,,0,,,0,five curves overlap on a small panel; not digitised
+Ni_castro1997_2,Ni,[Ni2(C4O4)(tren)2(H2O)2][ClO4]2 (2),,Fig. 5,chiT,dimer,cgs,,-2J,-0.4,cm-1,,2.15,0,,,0,scanned figure (rotated) covering 2-100 K only; not digitised
+Fe_yu2017_1,Fe,[Fe2(L-H)2]·2CH3CN (1),10.1039/c7dt00110j,Fig. 2,chiT,dimer,cgs,0.1,-2J,0.47,cm-1,-0.24,2.03,0,-0.24,HFEPR,1,published fit with D and E fixed at the HF-EPR values
+Fe_yu2017_2,Fe,[Fe2(L-OCH3)2] (2),10.1039/c7dt00110j,Fig. 2,chiT,dimer,cgs,0.1,-2J,0.86,cm-1,-0.38,2.02,0,-0.38,HFEPR,1,published fit with D and E fixed at the HF-EPR values
+Fe_yu2017_3,Fe,[Fe2(L-OC2H5)2]·2CH3CN (3),10.1039/c7dt00110j,Fig. 2,chiT,dimer,cgs,0.1,-2J,-0.72,cm-1,0.30,2.02,0,0.30,HFEPR,1,published fit with D and E fixed at the HF-EPR values
