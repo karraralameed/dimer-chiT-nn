@@ -1,0 +1,32 @@
+{
+ "S1": {
+  "D_half_range": 14.999999999999998,
+  "D_visible_for_J_above": -9.570329039932268,
+  "D_sign_visible_for_J_above": -5.987823361708432,
+  "max_mag_fraction_at_Dmax_Jmin": 0.00042026712515928766,
+  "fraction_of_prior_box_with_D_visible": 0.64,
+  "fraction_of_prior_box_with_sign_visible": 0.5629752066115703,
+  "J_5pct_lost_below": -279.236464944861
+ },
+ "S3/2": {
+  "D_half_range": 1.5,
+  "D_visible_for_J_above": -1.7234760363206032,
+  "D_sign_visible_for_J_above": -1.0312529687787697,
+  "max_mag_fraction_at_Dmax_Jmin": 3.989275631514403e-05,
+  "fraction_of_prior_box_with_D_visible": 0.4590082644628099,
+  "fraction_of_prior_box_with_sign_visible": 0.35223140495867766,
+  "J_5pct_lost_below": -136.31831436105114
+ },
+ "S5/2": {
+  "D_half_range": 2.5000000000000004,
+  "D_visible_for_J_above": -4.435440660806679,
+  "D_sign_visible_for_J_above": -2.4594748755455074,
+  "max_mag_fraction_at_Dmax_Jmin": 0.00022161909158868663,
+  "fraction_of_prior_box_with_D_visible": 0.5484297520661157,
+  "fraction_of_prior_box_with_sign_visible": 0.4828099173553719,
+  "J_5pct_lost_below": -57.657087192051044
+ },
+ "S1/2": {
+  "J_5pct_lost_below": -450.3851687899249
+ }
+}
