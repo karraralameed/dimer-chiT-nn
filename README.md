@@ -5,11 +5,14 @@ spin-only transition-metal dimer and return the spin-Hamiltonian parameters J, D
 zJ′, each with an uncertainty. For D the network returns a two-peaked answer, with the
 probability that D is positive, so a sign that the data cannot fix is reported as such.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24568404.svg)](https://doi.org/10.5281/zenodo.24568404)
+
 Code and data for the article:
 
 > K. Al-Ameed, *Learning spin Hamiltonians from magnetic susceptibility: uncertainty-aware neural
 > networks for exchange-coupled dimers that report which parameters the data determine*,
-> resubmitted to *Digital Discovery* (2026).
+> resubmitted to *Digital Discovery* (2026). The version used for the article is archived on Zenodo,
+> DOI [10.5281/zenodo.24568404](https://doi.org/10.5281/zenodo.24568404) (release v2.0.0).
 
 | Spin model | Typical metal ions | J range (−2J convention, cm⁻¹) | D range (cm⁻¹) |
 | --- | --- | --- | --- |
